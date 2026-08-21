@@ -72,3 +72,6 @@ phone shows the masked number when linked, none when the page was read and no ph
 
 ### Critical info:
 - No captcha solving has been implemented. the whole thing relies on the endpoint accepting empty tokens while the session is low risk, so the rotating proxy is effectively required for any real volume.
+
+
+Cashout off this site can be done only on accounts without a phone number linked (no 2fa on redeeming) and enough money approved to withdraw, via bank or paypal. One bank address (e.g. iban) or one paypal account can only be used in one singular account and never again on the site, or they will flag you. Useful if you've got numerous paypal logs which will last over time.  
